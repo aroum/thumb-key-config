@@ -1,0 +1,945 @@
+RUThumbKey:
+  main:
+    # --- Ряд 0 ---
+    key0_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "н", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "ф" }
+      left: { remove: true }
+      right: { text: "г" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "7" }
+    key0_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "с", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "з" }
+      left: { text: "б" }
+      right: { text: "ч" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: 8" }
+    key0_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "т", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "ы" }
+      left: { text: "ь" }
+      right: { text: "ъ" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "9" }
+    key0_3: # Globe / Keyboard
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: SwitchLanguage, size: LARGE }
+      top: { keyAction: SwitchIME}
+      bottom: { keyAction: HideKeyboard }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "0" }
+    # --- Ряд 1 ---
+    key1_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "е", size: LARGE }
+      top: { text: "х" }
+      bottom: { text: "ж" }
+      left: { remove: true }
+      right: { text: "э" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "4" }
+    key1_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "о", size: LARGE }
+      top: { text: "к" }
+      bottom: { text: "м" }
+      left: { text: "д" }
+      right: { text: "л"  }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "5" }
+    key1_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "а", size: LARGE }
+      top: { text: "-" }
+      bottom: { text: "_" }
+      right: { text: "—" }
+      left: { text: "@" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "6" }
+    key1_3: # SYM key
+      swipeType: EIGHT_WAY
+      center: { keyAction: ToggleNumericMode, size: LARGE }
+      top: { keyAction: Copy }
+      bottom: { keyAction: Paste }
+      left: { keyAction: Cut }
+      right: { remove: true }
+      topLeft: { keyAction: SelectAll}
+      topRight: { remove: true }
+      bottomLeft: { keyAction: Undo }
+      bottomRight: { keyAction: Redo }
+    # --- Ряд 2 ---
+    key2_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "р", size: LARGE }
+      top: { text: "п" }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { text: "я" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "1" }
+    key2_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "и", size: LARGE }
+      top: { text: "й" }
+      bottom: { remove: true }
+      left: { text: "у" }
+      right: { text: "ю" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "2" }
+    key2_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "в", size: LARGE }
+      top: { text: "ц" }
+      bottom: { remove: true }
+      left: { text: "ш" }
+      right: { text: "щ" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "3" }
+    key2_3: # Shift / Arrows
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: Delete, size: LARGE }
+      top: { keyAction: ToggleShiftModeTrue}
+      bottom: { keyAction: DeleteWordBeforeCursor }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+
+    # --- Ряд 3 (Низ) ---
+
+    key3_3: # Enter
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: IMEComplete, size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { remove: true }
+
+  shifted:
+    # --- Ряд 0 ---
+    key0_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "Н", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "Ф" }
+      left: { remove: true }
+      right: { text: "Г" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "7" }
+    key0_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "С", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "З" }
+      left: { text: "Б" }
+      right: { text: "Ч" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "8" }
+    key0_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "Т", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "Ы" }
+      left: { text: "Ь" }
+      right: { text: "Ъ" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "9" }
+    key0_3: # Globe
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: SwitchLanguage, size: LARGE }
+      top: { keyAction: SwitchIME}
+      bottom: { keyAction: HideKeyboard }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "0" }
+
+    # --- Ряд 1 ---
+    key1_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "Е", size: LARGE }
+      top: { text: "Х" }
+      bottom: { text: "Ж" }
+      left: { remove: true }
+      right: { text: "Э" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "4" }
+    key1_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "О", size: LARGE }
+      top: { text: "К" }
+      bottom: { text: "М" }
+      left: { text: "Д" }
+      right: { text: "Л" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "5" }
+    key1_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "А", size: LARGE }
+      top: { text: "-" }
+      bottom: { text: "_" }
+      right: { text: "—" }
+      left: { text: "@" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "6" }
+    key1_3: # SYM
+      swipeType: EIGHT_WAY
+      center: { keyAction: ToggleNumericMode, size: LARGE }
+      top: { keyAction: Copy }
+      bottom: { keyAction: Paste }
+      left: { keyAction: Cut }
+      right: { remove: true }
+      topLeft: { keyAction: SelectAll}
+      topRight: { remove: true }
+      bottomLeft: { keyAction: Undo }
+      bottomRight: { keyAction: Redo }
+
+    # --- Ряд 2 ---
+    key2_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "Р", size: LARGE }
+      top: { text: "П" }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { text: "Я" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "1" }
+    key2_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "И", size: LARGE }
+      top: { text: "Й" }
+      bottom: { remove: true }
+      left: { text: "У" }
+      right: { text: "Ю" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "2" }
+    key2_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "В", size: LARGE }
+      top: { text: "Ц" }
+      bottom: { remove: true }
+      left: { text: "Ш" }
+      right: { text: "Щ" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "3" }
+    key2_3: # Shift
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: Delete, size: LARGE }
+      top: { keyAction: ToggleShiftModeFalse}
+      bottom: { keyAction: DeleteWordBeforeCursor }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+
+    # --- Ряд 3 ---
+
+    key3_3: # Enter
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: IMEComplete, size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { remove: true }
+
+  numeric:
+    # --- Ряд 0 ---
+    key0_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "7", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "&" }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key0_1:
+      swipeType: EIGHT_WAY
+      center: { text: "8", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "%" }
+      left: { text: "[" }
+      right: { text: "]" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { text: "{" }
+      bottomRight: { text: "}" }
+    key0_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "9", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "." }
+      left: { text: "," }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key0_3: # 0
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "0", size: LARGE }
+      top: { keyAction: SwitchIME}
+      bottom: { keyAction: HideKeyboard }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+
+    # --- Ряд 1 ---
+    key1_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "4", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "=" }
+      left: { remove: true }
+      right: { text: "$" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key1_1:
+      swipeType: EIGHT_WAY
+      center: { text: "5", size: LARGE }
+      top: { text: "\"" }
+      bottom: { text: "'" }
+      left: { text: "(" }
+      right: { text: ")" }
+      topLeft: { text: "<" }
+      topRight: { text: ">" }
+      bottomLeft: { text: "`" }
+      bottomRight: { text: "~" }
+    key1_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "6", size: LARGE }
+      top: { text: "—" }
+      bottom: { text: "_" }
+      left: { text: "@" }
+      right: { text: "-" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key1_3: # ABC
+      swipeType: EIGHT_WAY
+      center: { keyAction: ToggleABCMode , size: LARGE }
+      top: { keyAction: Copy }
+      bottom: { keyAction: Paste }
+      left: { keyAction: Cut }
+      right: { remove: true }
+      topLeft: { keyAction: SelectAll}
+      topRight: { remove: true }
+      bottomLeft: { keyAction: Undo }
+      bottomRight: { keyAction: Redo }
+    # --- Ряд 2 ---
+    key2_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "1", size: LARGE }
+      top: { text: "?" }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { text: "!" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key2_1:
+      swipeType: EIGHT_WAY
+      center: { text: "2", size: LARGE }
+      top: { text: "|" }
+      bottom: { text: "|" }
+      left: { text: "/" }
+      right: { text: "\\" }
+      topLeft: { text: ":" }
+      topRight: { text: ";" }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key2_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "3", size: LARGE }
+      top: { text: "#" }
+      bottom: { remove: true }
+      left: { text: "№" }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key2_3: # Shift / Arrows
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: Delete, size: LARGE }
+      top: { keyAction: ToggleShiftModeTrue}
+      bottom: { keyAction: DeleteWordBeforeCursor }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+
+    # --- Ряд 3 ---
+
+    key3_1: # Spacebar
+      swipeType: FOUR_WAY_CROSS
+      center: { text: " ", size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { keyAction: Left }
+      right: { keyAction: Right }
+    key3_3: # Enter
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: IMEComplete, size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { remove: true }
+ENThumbKey:
+  main:
+    # --- Row 0 ---
+    key0_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "n", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "f" }
+      left: { remove: true }
+      right: { text: "g" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "7" }
+    key0_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "s", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "z" }
+      left: { text: "b" }
+      right: { text: "x" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "8" }
+    key0_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "t", size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { text: "'" }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "9" }
+    key0_3: # Globe / Keyboard
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: SwitchLanguage, size: LARGE }
+      top: { keyAction: SwitchIME}
+      bottom: { keyAction: HideKeyboard }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "0" }
+    
+    # --- Row 1 ---
+    key1_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "e", size: LARGE }
+      top: { text: "h" }
+      bottom: { text: "j" }
+      left: { remove: true }
+      right: { text: "$" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "4" }
+    key1_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "o", size: LARGE }
+      top: { text: "k" }
+      bottom: { text: "m" }
+      left: { text: "d" }
+      right: { text: "l" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "5" }
+    key1_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "a", size: LARGE }
+      top: { text: "-" }
+      bottom: { text: "_" }
+      right: { text: "—" }
+      left: { text: "@" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "6" }
+    key1_3: # SYM key
+      swipeType: EIGHT_WAY
+      center: { keyAction: ToggleNumericMode, size: LARGE }
+      top: { keyAction: Copy }
+      bottom: { keyAction: Paste }
+      left: { keyAction: Cut }
+      right: { remove: true }
+      topLeft: { keyAction: SelectAll}
+      topRight: { remove: true }
+      bottomLeft: { keyAction: Undo }
+      bottomRight: { keyAction: Redo }
+    
+    # --- Row 2 ---
+    key2_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "r", size: LARGE }
+      top: { text: "p" }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "1" }
+    key2_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "i", size: LARGE }
+      top: { text: "q" }
+      bottom: { remove: true }
+      left: { text: "u" }
+      right: { text: "y" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "2" }
+    key2_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "v", size: LARGE }
+      top: { text: "c" }
+      bottom: { remove: true }
+      left: { text: "w" }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "3" }
+    key2_3: # Shift / Arrows
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: Delete, size: LARGE }
+      top: { keyAction: ToggleShiftModeTrue}
+      bottom: { keyAction: DeleteWordBeforeCursor }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    
+    # --- Row 3 (Bottom) ---
+
+    key3_3: # Enter
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: IMEComplete, size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { remove: true }
+
+  shifted:
+    # --- Row 0 ---
+    key0_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "N", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "F" }
+      left: { remove: true }
+      right: { text: "G" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "7" }
+    key0_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "S", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "Z" }
+      left: { text: "B" }
+      right: { text: "X" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "8" }
+    key0_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "T", size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { text: "'" }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "9" }
+    key0_3: # Globe
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: SwitchLanguage, size: LARGE }
+      top: { keyAction: SwitchIME}
+      bottom: { keyAction: HideKeyboard }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "0" }
+    
+    # --- Row 1 ---
+    key1_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "E", size: LARGE }
+      top: { text: "H" }
+      bottom: { text: "J" }
+      left: { remove: true }
+      right: { text: "$" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "4" }
+    key1_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "O", size: LARGE }
+      top: { text: "K" }
+      bottom: { text: "M" }
+      left: { text: "D" }
+      right: { text: "L" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "5" }
+    key1_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "A", size: LARGE }
+      top: { text: "-" }
+      bottom: { text: "_" }
+      right: { text: "—" }
+      left: { text: "@" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "6" }
+    key1_3: # SYM
+      swipeType: EIGHT_WAY
+      center: { keyAction: ToggleNumericMode, size: LARGE }
+      top: { keyAction: Copy }
+      bottom: { keyAction: Paste }
+      left: { keyAction: Cut }
+      right: { remove: true }
+      topLeft: { keyAction: SelectAll}
+      topRight: { remove: true }
+      bottomLeft: { keyAction: Undo }
+      bottomRight: { keyAction: Redo }
+    
+    # --- Row 2 ---
+    key2_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "R", size: LARGE }
+      top: { text: "P" }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "1" }
+    key2_1:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "I", size: LARGE }
+      top: { text: "Q" }
+      bottom: { remove: true }
+      left: { text: "U" }
+      right: { text: "Y" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "2" }
+    key2_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "V", size: LARGE }
+      top: { text: "C" }
+      bottom: { remove: true }
+      left: { text: "W" }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+      longPress: { text: "3" }
+    key2_3: # Shift
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: Delete, size: LARGE }
+      top: { keyAction: ToggleShiftModeFalse}
+      bottom: { keyAction: DeleteWordBeforeCursor }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    
+    # --- Row 3 ---
+
+    key3_3: # Enter
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: IMEComplete, size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { remove: true }
+
+  numeric:
+    # --- Row 0 ---
+    key0_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "7", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "&" }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key0_1:
+      swipeType: EIGHT_WAY
+      center: { text: "8", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "%" }
+      left: { text: "[" }
+      right: { text: "]" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { text: "{" }
+      bottomRight: { text: "}" }
+    key0_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "9", size: LARGE }
+      top: { remove: true }
+      bottom: { text: "." }
+      left: { text: "," }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key0_3: # 0
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "0", size: LARGE }
+      top: { keyAction: SwitchIME}
+      bottom: { keyAction: HideKeyboard }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    
+    # --- Row 1 ---
+    key1_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "4", size: LARGE }
+      top: { text: "+" }
+      bottom: { text: "=" }
+      left: { remove: true }
+      right: { text: "$" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key1_1:
+      swipeType: EIGHT_WAY
+      center: { text: "5", size: LARGE }
+      top: { text: "\"" }
+      bottom: { text: "'" }
+      left: { text: "(" }
+      right: { text: ")" }
+      topLeft: { text: "<" }
+      topRight: { text: ">" }
+      bottomLeft: { text: "`" }
+      bottomRight: { text: "~" }
+    key1_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "6", size: LARGE }
+      top: { text: "—" }
+      bottom: { text: "_" }
+      left: { text: "@" }
+      right: { text: "-" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key1_3: # ABC
+      swipeType: EIGHT_WAY
+      center: { keyAction: ToggleABCMode , size: LARGE }
+      top: { keyAction: Copy }
+      bottom: { keyAction: Paste }
+      left: { keyAction: Cut }
+      right: { remove: true }
+      topLeft: { keyAction: SelectAll}
+      topRight: { remove: true }
+      bottomLeft: { keyAction: Undo }
+      bottomRight: { keyAction: Redo }
+    
+    # --- Row 2 ---
+    key2_0:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "1", size: LARGE }
+      top: { text: "?" }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { text: "!" }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key2_1:
+      swipeType: EIGHT_WAY
+      center: { text: "2", size: LARGE }
+      top: { text: "|" }
+      bottom: { text: "|" }
+      left: { text: "/" }
+      right: { text: "\\" }
+      topLeft: { text: ":" }
+      topRight: { text: ";" }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key2_2:
+      swipeType: FOUR_WAY_CROSS
+      center: { text: "3", size: LARGE }
+      top: { text: "#" }
+      bottom: { remove: true }
+      left: { text: "№" }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    key2_3: # Shift / Arrows
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: Delete, size: LARGE }
+      top: { keyAction: ToggleShiftModeTrue}
+      bottom: { keyAction: DeleteWordBeforeCursor }
+      left: { remove: true }
+      right: { remove: true }
+      topLeft: { remove: true }
+      topRight: { remove: true }
+      bottomLeft: { remove: true }
+      bottomRight: { remove: true }
+    
+    # --- Row 3 ---
+
+    key3_1: # Spacebar
+      swipeType: FOUR_WAY_CROSS
+      center: { text: " ", size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { keyAction: Left }
+      right: { keyAction: Right }
+    key3_3: # Enter
+      swipeType: FOUR_WAY_CROSS
+      center: { keyAction: IMEComplete, size: LARGE }
+      top: { remove: true }
+      bottom: { remove: true }
+      left: { remove: true }
+      right: { remove: true }
